@@ -1,16 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap');
+
 .events-card-list {
   display: flex;
   flex-direction: column;
   gap: 68px;
-  width: min(100%, 1180px);
+  width: 1180px;
   margin: 0 auto;
+  font-family: 'Nunito', sans-serif;
 }
 
 .event-card {
   display: grid;
   grid-template-columns: minmax(250px, 390px) minmax(320px, 1fr);
-  align-items: center;
-  gap: 46px;
+  align-items: start;
+  gap: 72px;
 
   &--right {
     grid-template-columns: minmax(320px, 1fr) minmax(250px, 390px);
@@ -24,22 +27,22 @@
     }
 
     .event-card__date {
-      background-color: #ffd15c;
+      background-color: #FFD358;
+;
     }
   }
 
   &--left {
     .event-card__date {
-      background-color: #a7d520;
+      background-color: #AED032;
     }
   }
 }
 
 .event-card__content {
-  display: grid;
-  grid-template-columns: 96px 1fr;
-  align-items: center;
-  gap: 34px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
 }
 
 .event-card__date {
@@ -52,6 +55,7 @@
   border-radius: 12px;
   color: #ffffff;
   line-height: 1;
+  margin-bottom: 26px;
 
   span {
     font-size: 40px;
@@ -67,9 +71,9 @@
 
 .event-card__info {
   h3 {
-    margin: 0 0 12px;
-    color: #20234d;
-    font-size: 38px;
+    margin: 0 0 10px;
+    color: #222443;
+    font-size: 48px;
     font-weight: 800;
     line-height: 1.08;
   }
@@ -79,9 +83,10 @@
   display: flex;
   align-items: center;
   gap: 8px;
-  margin-bottom: 26px;
-  color: #8f91a8;
-  font-size: 15px;
+  margin-bottom: 34px;
+  color: #222443;
+  opacity: 0.7;
+  font-size: 20px;
   font-weight: 600;
 
   img {
@@ -92,8 +97,8 @@
 }
 
 .event-card__link {
-  color: #20234d;
-  font-size: 13px;
+  color: #222443;
+  font-size: 16px;
   font-weight: 800;
   text-decoration: underline;
   text-underline-offset: 4px;
@@ -126,13 +131,13 @@
   }
 
   .event-card__content {
-    grid-template-columns: 78px 1fr;
-    gap: 18px;
+    display: flex;
   }
 
   .event-card__date {
     width: 78px;
     height: 78px;
+    margin-bottom: 18px;
 
     span {
       font-size: 30px;
