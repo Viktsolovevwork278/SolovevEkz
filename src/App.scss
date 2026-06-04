@@ -1,22 +1,35 @@
 @import url('https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap');
 
+.header {
+      display: flex;
+  flex-direction: column;
+  width: 1240px;
+  margin: 0 auto;
+    font-family: 'Nunito', sans-serif;
+    text-align: center;
+    margin-bottom: 100px;
+    background-image: url('../header.png');
+    background-size: cover;
+    background-color: #83c8e8;
+}
+
 .events-card-list {
   display: flex;
   flex-direction: column;
-  gap: 68px;
-  width: 1180px;
+  gap: 80px;
+  width: 1240px;
   margin: 0 auto;
   font-family: 'Nunito', sans-serif;
 }
 
 .event-card {
   display: grid;
-  grid-template-columns: minmax(250px, 390px) minmax(320px, 1fr);
+  grid-template-columns: minmax(250px, 399px) minmax(320px, 1fr);
   align-items: start;
-  gap: 72px;
+  gap: 56px;
 
   &--right {
-    grid-template-columns: minmax(320px, 1fr) minmax(250px, 390px);
+    grid-template-columns: minmax(320px, 1fr) minmax(250px, 399px);
 
     .event-card__content {
       order: 2;
@@ -50,21 +63,21 @@
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  width: 96px;
-  height: 96px;
+  width: 140px;
+  height: 140px;
   border-radius: 12px;
   color: #ffffff;
   line-height: 1;
   margin-bottom: 26px;
 
   span {
-    font-size: 40px;
+    font-size: 56px;
     font-weight: 800;
   }
 
   p {
     margin: 8px 0 0;
-    font-size: 18px;
+    font-size: 32px;
     font-weight: 800;
   }
 }
